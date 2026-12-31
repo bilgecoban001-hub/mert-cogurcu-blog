@@ -747,8 +747,8 @@ cite {
 
   .post-image-link img {
     height: auto;
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
+    aspect-ratio: auto;
+    object-fit: contain;
   }
 
   .post-info {
