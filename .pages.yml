@@ -1,0 +1,39 @@
+media:
+  input: media
+  output: /media
+content:
+  - name: posts
+    label: Blog Yazıları
+    type: collection
+    path: posts
+    view:
+      fields: [title, date, published]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Yazı Başlığı
+        type: string
+        required: true
+      - name: date
+        label: Yayın Tarihi
+        type: date
+        required: true
+      - name: cover
+        label: Kapak Fotoğrafı
+        type: image
+        required: true
+      - name: category
+        label: Kategori
+        type: string
+        default: KİŞİSEL GELİŞİM
+      - name: published
+        label: Yayında
+        type: boolean
+        default: false
+      - name: body
+        label: Yazı
+        type: rich-text

@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Nasıl Başarılı Olurum? | Mert Çöğürcü Blog</title>
+
+  <meta
+    name="description"
+    content="Hedef belirlemek, akıllıca çalışmak ve başarıya ulaşmak üzerine Mert Çöğürcü'nün yazısı.">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+
+    /* BLOG SAYFASI */
+
+    .article-header {
+      position: relative;
+      height: auto;
+      min-height: 76px;
+      background: #f8f6f2;
+      border-bottom: 1px solid rgba(32,32,29,.2);
+    }
+
+    .article-header nav {
+      margin-right: 0;
+    }
+
+    .article-page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 75px 7vw 110px;
+    }
+
+    .article-kicker {
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .19em;
+      color: #a85f42;
+      margin: 0 0 20px;
+    }
+
+    .article-page h1 {
+      font: 400 clamp(2.7rem,6vw,5.2rem)/1.07 Georgia,serif;
+      letter-spacing: -.035em;
+      margin: 0 0 24px;
+    }
+
+    .article-byline {
+      font: .8rem Arial, sans-serif;
+      letter-spacing: .09em;
+      margin: 0 0 45px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid rgba(32,32,29,.2);
+    }
+
+    .article-body {
+      max-width: 690px;
+      font: 1.23rem/1.85 Georgia,serif;
+    }
+
+    .article-body p {
+      margin: 0 0 1.65em;
+    }
+
+    /* HİKÂYE KUTUSU */
+
+    .story-box {
+      margin: 45px 0;
+      padding: 35px;
+
+      background: #e6ded0;
+      border-left: 3px solid #a85f42;
+    }
+
+    .story-box h2 {
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      font-weight: 400;
+      margin: 0 0 25px;
+    }
+
+    .story-box p {
+      margin-bottom: 22px;
+    }
+
+    .story-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ÜÇ AŞAMA */
+
+    .success-steps {
+      list-style: none;
+      counter-reset: success;
+      padding: 0;
+      margin: 45px 0;
+    }
+
+    .success-steps li {
+      counter-increment: success;
+      position: relative;
+
+      padding: 25px 0 25px 65px;
+      border-top: 1px solid rgba(32,32,29,.2);
+
+      font-family: Georgia, serif;
+      font-size: 1.3rem;
+    }
+
+    .success-steps li::before {
+      content: counter(success, decimal-leading-zero);
+
+      position: absolute;
+      left: 0;
+      top: 25px;
+
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+      color: #a85f42;
+    }
+
+    /* VURGU */
+
+    .article-highlight {
+      margin: 45px 0;
+      padding: 30px;
+
+      background: #e6ded0;
+      border-left: 3px solid #a85f42;
+    }
+
+    .article-highlight p {
+      margin: 0;
+      font-size: 1.35rem;
+      line-height: 1.6;
+    }
+
+    /* YAZAR İMZASI */
+
+    .article-signature {
+      font-style: italic;
+      text-align: right;
+      margin-top: 45px;
+      font-size: 1.4rem;
+    }
+
+    /* YORUM BÖLÜMÜ */
+
+    .comments-section {
+      max-width: 690px;
+      margin: 65px 0 15px;
+      padding-top: 35px;
+      border-top: 1px solid rgba(32,32,29,.2);
+    }
+
+    .comments-section h2 {
+      font: 400 2.2rem Georgia,serif;
+      margin: 0 0 12px;
+    }
+
+    .comments-section p {
+      font: .95rem/1.6 Arial,sans-serif;
+      margin: 0 0 28px;
+    }
+
+    #disqus_thread {
+      margin-top: 30px;
+      min-height: 200px;
+    }
+
+    /* BLOGA DÖN */
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      color: #a85f42;
+      text-decoration: none;
+      font: .85rem Arial,sans-serif;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    /* MOBİL */
+
+    @media(max-width:700px) {
+
+      .article-header {
+        padding: 14px 5%;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .article-header nav {
+        margin-right: 0;
+        gap: 12px;
+      }
+
+      .article-page {
+        padding: 55px 7vw 80px;
+      }
+
+      .article-body {
+        font-size: 1.1rem;
+        line-height: 1.8;
+      }
+
+      .story-box {
+        padding: 22px;
+      }
+
+      .success-steps li {
+        padding-left: 48px;
+        font-size: 1.1rem;
+      }
+
+      .success-steps li::before {
+        font-size: 1.25rem;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ÜST MENÜ -->
+
+  <header class="site-header article-header">
+
+    <a class="logo" href="index.html">
+      (Kişisel Gelişim Blog)
+    </a>
+
+    <nav aria-label="Ana menü">
+
+      <a href="index.html#yazilar">
+        YAZILAR
+      </a>
+
+      <a href="index.html#hakkimda">
+        HAKKIMDA
+      </a>
+
+      <a href="mailto:Mertcogurcu1@gmail.com">
+        İLETİŞİM
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <article class="article-page">
+
+      <!-- BLOG BAŞLIĞI -->
+
+      <p class="article-kicker">
+        KİŞİSEL GELİŞİM · BAŞARI
+      </p>
+
+      <h1>
+        Nasıl Başarılı Olurum?
+      </h1>
+
+      <p class="article-byline">
+        MERT ÇÖĞÜRCÜ
+      </p>
+
+
+      <!-- BLOG YAZISI -->
+
+      <div class="article-body">
+
+        <p>
+          Başarının ölçütü kişiden kişiye değişir,
+          bu bir gerçek.
+
+          Kimileri için başarı, son model bir cep
+          telefonuna sahip olmakken kimileri için
+          kendi şirketini kurmak olabilir.
+
+          Peki, başarıyı nasıl ölçeceğiz?
+        </p>
+
+
+        <p>
+          Başarının, sözlükte yazmaz ama eş anlamlısı
+          ‘hedef’tir.
+
+          Yani ne kadar büyük hedefler belirleyip
+          başarabilirsen, o kadar başarılı olursun.
+
+          İlk adım, hedeflerini ve hayallerini belirlemektir.
+
+          Hedefi olmayanın başarılı olma şansı yoktur!
+
+          Hedefin küçük veya büyük olabilir,
+          ama ne kadar büyük hedefler koyarsan,
+          o kadar yüksek başarı elde edersin.
+        </p>
+
+
+        <p>
+          Şimdi hedeflerini ve hayallerini belirledin,
+          peki sonra ne yapacaksın?
+
+          Sana bolca çalışman ve asla pes etmemen
+          gerektiğini söyleyenler var, değil mi?
+
+          İşte bunlar klişe sözler.
+
+          Artık çok çalışmak yerine akıllıca çalışmak
+          gerekiyor.
+
+          Peki, akıllıca çalışmak nedir?
+
+          Gel bir örnekle açıklayalım:
+        </p>
+
+
+        <!-- AHMET VE MEHMET HİKÂYESİ -->
+
+        <div class="story-box">
+
+          <h2>
+            Ahmet ve Mehmet'in Hikâyesi
+          </h2>
+
+          <p>
+            Bir gün Ahmet ve Mehmet adında iki adam
+            odun kesmek üzere ormana gidiyorlar.
+
+            Ahmet sürekli çalışıyor, çok nadir ara veriyor
+            ve akşamları çok geç saatlere kadar
+            çalışmaya devam ediyormuş.
+
+            Mehmet ise sık sık ara veriyor üstüne
+            üstlük de erkenden evine gidiyormuş.
+          </p>
+
+          <p>
+            Bir süre çalıştıktan sonra bir araya
+            gelip kestikleri odunları saymışlar.
+
+            Ortaya çıkan sonuç şaşırtıcıymış.
+
+            Daha çok çalışmasına rağmen Ahmet,
+            Mehmet'ten çok daha az sayıda odun kesebilmiş.
+          </p>
+
+          <p>
+            Bu duruma sinirlenen Ahmet:
+
+            "Ben çok daha fazla çalıştım fakat
+            o neredeyse benim yarım kadar çalıştı.
+
+            Nasıl olur da benden çok daha fazla
+            odun keser!"
+          </p>
+
+          <p>
+            Mehmet gülerek:
+
+            "Doğru sen durmadan çalıştın fakat
+            ben aralarda baltamı biliyordum ki
+            daha hızlı kesebileyim.
+
+            Keskin balta odunları daha hızlı keser."
+          </p>
+
+        </div>
+
+
+        <!-- AKILLICA ÇALIŞMA -->
+
+        <p>
+          Akıllıca çalışmak, hem zamanını hem de
+          enerjini verimli kullanmanı sağlar.
+
+          Başarı kaçınılmaz olur.
+
+          Sadece çok çalışmak yetmez, ara ara durup
+          “Akıllıca mı çalışıyorum?” diye sormak gerekir.
+        </p>
+
+
+        <p>
+          Hedeflerini belirledin, akıllıca çalışıyorsun.
+
+          Peki, son aşama nedir?
+
+          Gerçekten başarmak istemek!
+
+          Akıllıca çalışarak yol kat ettiğinde ve
+          hedefini gerçekten başarmak istediğinde
+          motive olman kaçınılmazdır.
+
+          İstemesen bile motive olursun.
+
+          Bu 3 aşamayı kafandan çıkarma:
+        </p>
+
+
+        <!-- BAŞARININ ÜÇ AŞAMASI -->
+
+        <ol class="success-steps">
+
+          <li>
+            Hedeflerini/Hayallerini Belirlemek
+          </li>
+
+          <li>
+            Akıllıca Çalışmanın Planını Yapmak
+          </li>
+
+          <li>
+            Hedefi/Hayali Gerçekten İstemek
+          </li>
+
+        </ol>
+
+
+        <!-- SONUÇ -->
+
+        <div class="article-highlight">
+
+          <p>
+            Son olarak, hedeflerini olabildiğince
+            büyük oluştur ama imkansız olmasın.
+
+            Bu 3 aşama sindirildiğinde ve
+            uygulandığında, başaramayacağın
+            hiçbir hedef yoktur.
+          </p>
+
+        </div>
+
+
+        <p>
+          Hala daha bu 3 aşamayı oluşturamıyorum
+          diyorsan anasayfada mail adresim yazılı
+          git ve mail at.
+
+          Artık bahanelerle kendini kandıran
+          insan istemiyorum.
+
+          Her çabayı ver ve başarılı ol.
+
+          Bunda anlaşılmayacak bir şey yok!
+        </p>
+
+
+        <!-- YAZAR İMZASI -->
+
+        <p class="article-signature">
+          Mert Çöğürcü
+        </p>
+
+      </div>
+
+
+      <!-- DISQUS YORUM SİSTEMİ -->
+
+      <section
+        class="comments-section"
+        id="yorumlar"
+        aria-labelledby="yorum-baslik">
+
+        <h2 id="yorum-baslik">
+          Düşüncelerini Paylaş
+        </h2>
+
+        <p>
+          Bu yazı hakkında ne düşünüyorsun?
+          Deneyimlerini ve fikirlerini
+          yorumlarda paylaşabilirsin.
+        </p>
+
+        <div id="disqus_thread"></div>
+
+        <script>
+
+          var disqus_config = function () {
+
+            this.page.identifier =
+              "mert-cogurcu-nasil-basarili-olurum";
+
+          };
+
+          (function () {
+
+            var d = document;
+            var s = d.createElement("script");
+
+            s.src =
+              "https://mert-cogurcu-blog.disqus.com/embed.js";
+
+            s.setAttribute(
+              "data-timestamp",
+              +new Date()
+            );
+
+            (d.head || d.body).appendChild(s);
+
+          })();
+
+        </script>
+
+        <noscript>
+          Yorumları görüntülemek için
+          JavaScript etkin olmalıdır.
+        </noscript>
+
+      </section>
+
+
+      <!-- BLOGA DÖN -->
+
+      <a class="back-link" href="index.html#yazilar">
+        ← Blog Yazılarına Dön
+      </a>
+
+    </article>
+
+  </main>
+
+
+  <!-- ALT BİLGİ -->
+
+  <footer class="site-footer">
+
+    <div>
+
+      <a class="logo" href="index.html">
+        (Kişisel Gelişim Blog)
+      </a>
+
+      <p>
+        Okumak, düşünmek ve hayata
+        başka bir açıdan bakmak üzerine.
+      </p>
+
+    </div>
+
+    <div>
+
+      <a href="mailto:Mertcogurcu1@gmail.com">
+        İletişim
+      </a>
+
+    </div>
+
+    <p class="copyright">
+      © Tüm hakları saklıdır.
+    </p>
+
+  </footer>
+
+</body>
+</html>

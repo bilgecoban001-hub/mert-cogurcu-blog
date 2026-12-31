@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>
+    Kararsızlıktan Nasıl Kurtulabilirim? | Mert Çöğürcü Blog
+  </title>
+
+  <meta
+    name="description"
+    content="Kararsızlıktan kurtulmak, seçenekleri değerlendirmek ve daha bilinçli kararlar vermek üzerine Mert Çöğürcü'nün yazısı.">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+
+    /* BLOG SAYFASI */
+
+    .article-header {
+      position: relative;
+      height: auto;
+      min-height: 76px;
+      background: #f8f6f2;
+      border-bottom: 1px solid rgba(32,32,29,.2);
+    }
+
+    .article-header nav {
+      margin-right: 0;
+    }
+
+    .article-page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 75px 7vw 110px;
+    }
+
+    .article-kicker {
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .19em;
+      color: #a85f42;
+      margin: 0 0 20px;
+    }
+
+    .article-page h1 {
+      font: 400 clamp(2.7rem,6vw,5.2rem)/1.07 Georgia,serif;
+      letter-spacing: -.035em;
+      margin: 0 0 24px;
+    }
+
+    .article-byline {
+      font: .8rem Arial, sans-serif;
+      letter-spacing: .09em;
+      margin: 0 0 45px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid rgba(32,32,29,.2);
+    }
+
+    .article-body {
+      max-width: 690px;
+      font: 1.23rem/1.85 Georgia,serif;
+    }
+
+    .article-body p {
+      margin: 0 0 1.65em;
+    }
+
+    /* KARAR VERME ADIMLARI */
+
+    .decision-steps {
+      list-style: none;
+      counter-reset: decision;
+      padding: 0;
+      margin: 45px 0;
+    }
+
+    .decision-steps li {
+      counter-increment: decision;
+      position: relative;
+
+      padding: 28px 0 28px 65px;
+      border-top: 1px solid rgba(32,32,29,.2);
+    }
+
+    .decision-steps li::before {
+      content: counter(decision, decimal-leading-zero);
+
+      position: absolute;
+      left: 0;
+      top: 28px;
+
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+      color: #a85f42;
+    }
+
+    .decision-steps p {
+      margin: 0;
+    }
+
+    /* ÖNEMLİ NOT */
+
+    .article-highlight {
+      margin: 45px 0;
+      padding: 30px;
+
+      background: #e6ded0;
+      border-left: 3px solid #a85f42;
+    }
+
+    .article-highlight h2 {
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin: 0 0 18px;
+    }
+
+    .article-highlight p {
+      margin: 0;
+    }
+
+    /* YAZAR İMZASI */
+
+    .article-signature {
+      font-style: italic;
+      text-align: right;
+      margin-top: 45px;
+      font-size: 1.4rem;
+    }
+
+    /* YORUM BÖLÜMÜ */
+
+    .comments-section {
+      max-width: 690px;
+      margin: 65px 0 15px;
+      padding-top: 35px;
+      border-top: 1px solid rgba(32,32,29,.2);
+    }
+
+    .comments-section h2 {
+      font: 400 2.2rem Georgia,serif;
+      margin: 0 0 12px;
+    }
+
+    .comments-section p {
+      font: .95rem/1.6 Arial,sans-serif;
+      margin: 0 0 28px;
+    }
+
+    #disqus_thread {
+      margin-top: 30px;
+      min-height: 200px;
+    }
+
+    /* BLOGA DÖN */
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      color: #a85f42;
+      text-decoration: none;
+      font: .85rem Arial,sans-serif;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    /* MOBİL */
+
+    @media(max-width:700px) {
+
+      .article-header {
+        padding: 14px 5%;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .article-header nav {
+        margin-right: 0;
+        gap: 12px;
+      }
+
+      .article-page {
+        padding: 55px 7vw 80px;
+      }
+
+      .article-body {
+        font-size: 1.1rem;
+        line-height: 1.8;
+      }
+
+      .decision-steps li {
+        padding-left: 48px;
+      }
+
+      .decision-steps li::before {
+        font-size: 1.25rem;
+      }
+
+      .article-highlight {
+        padding: 22px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ÜST MENÜ -->
+
+  <header class="site-header article-header">
+
+    <a class="logo" href="index.html">
+      (Kişisel Gelişim Blog)
+    </a>
+
+    <nav aria-label="Ana menü">
+
+      <a href="index.html#yazilar">
+        YAZILAR
+      </a>
+
+      <a href="index.html#hakkimda">
+        HAKKIMDA
+      </a>
+
+      <a href="mailto:Mertcogurcu1@gmail.com">
+        İLETİŞİM
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <article class="article-page">
+
+      <!-- BLOG BAŞLIĞI -->
+
+      <p class="article-kicker">
+        KİŞİSEL GELİŞİM · KARAR VERME
+      </p>
+
+      <h1>
+        Kararsızlıktan Nasıl Kurtulabilirim?
+      </h1>
+
+      <p class="article-byline">
+        MERT ÇÖĞÜRCÜ
+      </p>
+
+
+      <!-- BLOG YAZISI -->
+
+      <div class="article-body">
+
+        <p>
+          Hayatın boyunca binlerce konuda kararsızlık
+          yaşayanlardan mısın sen de?
+
+          Bunlardan bazıları hayati derecede önemliyken
+          bazıları ise tamamen önemsizdir.
+
+          Fakat tamamen önemsiz olmasına rağmen bile
+          uzun süreler kararsızlık yaşıyorsun, değil mi?
+
+          Peki bu durumu nasıl değiştirebilirsin?
+
+          Kararsızlığı kararlılığa nasıl çevireceksin?
+
+          Cevabını anlatıyorum.
+        </p>
+
+
+        <p>
+          Açıklamaya birkaç örnek ile başlıyoruz.
+
+          Mesela üniversite sınavından sonra hangi
+          bölümü tercih edeceğine ne kadar sürede
+          karar verdin?
+
+          Belki de karar veremeden hiç emin olmamakla
+          birlikte bir seçim yaptın.
+
+          Bir başka örnek olarak ise en son alışveriş
+          yaptığın mağazada iki tişört arasından
+          hangisini alacağına ne kadar sürede karar verdin?
+        </p>
+
+
+        <p>
+          Peki bir düşün!
+
+          Sence bu iki örnekten hangisi daha kritik
+          bir öneme sahip?
+
+          Bazı insanların ikinci örneğe daha fazla
+          zaman harcadığını biliyor musun?
+
+          Burada anlatmak istediğim şey tişörtler
+          veya üniversite tercihleri değil.
+
+          Önemsiz konularda kalınan kararsızlık ile
+          tüm hayatını etkileyebilecek kararsızlıktan
+          bahsediyorum.
+        </p>
+
+
+        <p>
+          Peki bu kararsızlıktan nasıl kurtulacaksın?
+
+          Bu durumdan kurtulmak mümkün fakat anlaması
+          biraz karışık gelecek maalesef.
+
+          Eğer aşağıdaki talimatları anlamaya çalışıp
+          sadece bir kez hayatında uygulayabilirsen
+          artık kararsızlık diye bir problemin
+          olmadığını göreceksin.
+
+          Fakat tekrar belirtmek istiyorum ki aşağıdaki
+          maddeler karışık görünmesine rağmen aslında
+          o kadar da değiller ve bu yüzden de yarısına
+          gelip sıkılıp bırakma, anlamaya çalış.
+
+          Hemen sıkılacağını düşünüyorsan da sen kendini
+          falan geliştirmek istemiyor, içini rahatlatıyorsun.
+
+          O halde kapat bu sayfayı git başka şekilde
+          içini rahatlat.
+
+          Burası iç rahatlatma yeri değil, kendini
+          geliştirmeye istekli insanların yeri!
+        </p>
+
+
+        <!-- ALTI ADIMLIK YÖNTEM -->
+
+        <ol class="decision-steps">
+
+          <li>
+            <p>
+              Öncelikle karar vermen gereken seçenekleri
+              iyice anladığına emin ol.
+
+              Tam olarak ve doğru bir şekilde anlaşılmayan
+              opsiyonlar yanlış karar vermene neden olabilir.
+
+              Bu yüzden çok iyi anladıktan sonra karar
+              aşamasına geçmelisin.
+            </p>
+          </li>
+
+
+          <li>
+            <p>
+              Seçenekleri iyice anladıktan sonra ise ilk
+              olarak hepsini kafanda ölçüp biç ve
+              içlerinden birisini seç.
+
+              Fakat bu seçim senin şu an için nihai
+              seçimin olmayacak bu yüzden saatler harcama!
+            </p>
+          </li>
+
+
+          <li>
+            <p>
+              Bu ilk seçimden sonra diğer seçeneklerin,
+              senin seçtiğinden ne ölçüde avantajlı yönü
+              var bunları belirlemeye çalış.
+
+              Örneğin 3 seçenekli bir karar verme
+              sürecindeysen ve sen 2. seçeneği seçtiysen
+              1. ve 3. seçenekleri tek tek ele alarak
+              senin seçiminden hangi yönlerden avantajlı
+              bunu belirlemeye çalış.
+            </p>
+          </li>
+
+
+          <li>
+            <p>
+              Eğer elle tutulur derecede avantajlar
+              bulabiliyorsan seçimini değiştirerek
+              yenisini ele al.
+
+              Örneğin 2. seçeneği seçtikten sonra
+              1. seçeneğin avantajlarını dikkate aldığında
+              gerçekten büyük farklar olduğunu gördüysen
+              bu sefer seçimin 1. seçenek olmuş olur.
+            </p>
+          </li>
+
+
+          <li>
+            <p>
+              Daha sonrasında ise bu sefer sona kalan
+              3. seçeneği avantaj yönünden değerlendir.
+
+              (2. seçenek 1. seçeneğe kaybettiği için
+              artık seçenekler arasında değildir.)
+            </p>
+          </li>
+
+
+          <li>
+            <p>
+              Son olarak eğer 3. seçenek 1. seçeneğe
+              göre daha avantajlı ise onu seç.
+
+              Değil ise 1. seçenek artık senin nihai
+              seçeneğin oluyor ve kararını vermiş oluyorsun.
+            </p>
+          </li>
+
+        </ol>
+
+
+        <!-- ÖNEMLİ NOT -->
+
+        <div class="article-highlight">
+
+          <h2>Önemli Bir Nokta</h2>
+
+          <p>
+            Yukarıdaki maddelerden bağımsız olarak,
+            herhangi bir karar verme süren boyunca
+            film-dizi izlemek gibi kafa dağıtıcı
+            işlerle uğraşmanı önermeyeceğim.
+
+            Çünkü istesen bile bu stres altında
+            kafanı dağıtamaz aksine daha da sıkıştırırsın.
+          </p>
+
+        </div>
+
+
+        <!-- ÇOK SEÇENEKLİ DURUMLAR -->
+
+        <p>
+          Son olarak ise daha fazla seçenekli durumlarda
+          neler yapabileceğini söylemek isterim.
+
+          Örneğin 32 seçenekli bir durumdaysan bu yöntemi
+          maalesef uygulayamazsın.
+
+          Bu durumda ise seçenek sayısı fazla olduğundan
+          ve hepsine aynı yakınlıkta olamayacağından
+          otomatikman bir çoğu elenmiş olacaktır.
+
+          Sayıyı indirebildiğin kadar aza indirmeye
+          çalışarak bu yöntemi uygula.
+        </p>
+
+
+        <!-- YAZAR İMZASI -->
+
+        <p class="article-signature">
+          Mert Çöğürcü
+        </p>
+
+      </div>
+
+
+      <!-- DISQUS YORUM SİSTEMİ -->
+
+      <section
+        class="comments-section"
+        id="yorumlar"
+        aria-labelledby="yorum-baslik">
+
+        <h2 id="yorum-baslik">
+          Düşüncelerini Paylaş
+        </h2>
+
+        <p>
+          Bu yazı hakkında ne düşünüyorsun?
+          Deneyimlerini ve fikirlerini
+          yorumlarda paylaşabilirsin.
+        </p>
+
+        <div id="disqus_thread"></div>
+
+        <script>
+
+          var disqus_config = function () {
+
+            this.page.identifier =
+              "mert-cogurcu-kararsizliktan-kurtulmak";
+
+          };
+
+          (function () {
+
+            var d = document;
+            var s = d.createElement("script");
+
+            s.src =
+              "https://mert-cogurcu-blog.disqus.com/embed.js";
+
+            s.setAttribute(
+              "data-timestamp",
+              +new Date()
+            );
+
+            (d.head || d.body).appendChild(s);
+
+          })();
+
+        </script>
+
+        <noscript>
+          Yorumları görüntülemek için
+          JavaScript etkin olmalıdır.
+        </noscript>
+
+      </section>
+
+
+      <!-- BLOGA DÖN -->
+
+      <a class="back-link" href="index.html#yazilar">
+        ← Blog Yazılarına Dön
+      </a>
+
+    </article>
+
+  </main>
+
+
+  <!-- ALT BİLGİ -->
+
+  <footer class="site-footer">
+
+    <div>
+
+      <a class="logo" href="index.html">
+        (Kişisel Gelişim Blog)
+      </a>
+
+      <p>
+        Okumak, düşünmek ve hayata
+        başka bir açıdan bakmak üzerine.
+      </p>
+
+    </div>
+
+    <div>
+
+      <a href="mailto:Mertcogurcu1@gmail.com">
+        İletişim
+      </a>
+
+    </div>
+
+    <p class="copyright">
+      © Tüm hakları saklıdır.
+    </p>
+
+  </footer>
+
+</body>
+</html>
