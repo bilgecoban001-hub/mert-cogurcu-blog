@@ -42,7 +42,6 @@ section[id] {
   scroll-margin-top: 85px;
 }
 
-
 /* ==========================================
    ÜST MENÜ
 ========================================== */
@@ -88,7 +87,6 @@ section[id] {
 .site-header nav a:hover {
   text-decoration: underline;
 }
-
 
 /* ==========================================
    GİRİŞ BÖLÜMÜ
@@ -237,7 +235,6 @@ section[id] {
   font-size: 0.9rem;
 }
 
-
 /* ==========================================
    GENEL BÖLÜMLER
 ========================================== */
@@ -263,7 +260,6 @@ section[id] {
 
   margin: 0;
 }
-
 
 /* ==========================================
    BLOG YAZILARI
@@ -363,7 +359,6 @@ section[id] {
   text-decoration: underline;
 }
 
-
 /* ==========================================
    HAKKIMDA
    DEFTER ARKA PLANI
@@ -434,13 +429,17 @@ section[id] {
   margin: 0;
 }
 
-/* YAZAR FOTOĞRAFI */
+/* ==========================================
+   YAZAR FOTOĞRAFI
+   KIRPMA YOK - ORİJİNAL ORAN
+========================================== */
 
 .author-photo-wrapper {
   width: 64%;
   max-width: 850px;
 
   margin: 390px auto 0;
+  overflow: visible;
 }
 
 .author-photo {
@@ -449,9 +448,9 @@ section[id] {
   width: 100%;
   height: auto;
 
-  aspect-ratio: 1.55 / 1;
+  aspect-ratio: auto;
 
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -479,7 +478,6 @@ section[id] {
 
   margin: 0 0 12px;
 }
-
 
 /* ==========================================
    OKUYUCU YORUMLARI
@@ -519,7 +517,6 @@ cite {
 
   color: #c9b9a2;
 }
-
 
 /* ==========================================
    BLOG DETAY SAYFALARI
@@ -562,7 +559,6 @@ cite {
   text-decoration: underline;
 }
 
-
 /* ==========================================
    ALT BİLGİ
 ========================================== */
@@ -592,7 +588,6 @@ cite {
   text-align: right;
   align-self: end;
 }
-
 
 /* ==========================================
    TABLET
@@ -646,7 +641,6 @@ cite {
 
 }
 
-
 /* ==========================================
    MOBİL
 ========================================== */
@@ -676,7 +670,6 @@ cite {
   .site-header nav a {
     font-size: 0.6rem;
   }
-
 
   /* GİRİŞ */
 
@@ -730,13 +723,11 @@ cite {
     min-height: 105px;
   }
 
-
   /* GENEL */
 
   .section {
     padding: 75px 7vw;
   }
-
 
   /* BLOG */
 
@@ -763,7 +754,6 @@ cite {
   .post-info {
     padding-top: 16px;
   }
-
 
   /* HAKKIMDA */
 
@@ -793,7 +783,10 @@ cite {
   }
 
   .author-photo {
-    aspect-ratio: 4 / 3;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
   }
 
   .author-info {
@@ -805,14 +798,12 @@ cite {
     font-size: 1.2rem;
   }
 
-
   /* OKUYUCU YORUMLARI */
 
   .quote-grid {
     grid-template-columns: 1fr;
     gap: 40px;
   }
-
 
   /* ALT BİLGİ */
 
@@ -824,7 +815,6 @@ cite {
   .copyright {
     text-align: left;
   }
-
 
   /* BLOG DETAY */
 
